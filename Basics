@@ -1,0 +1,112 @@
+CSS Basics 
+
+ 
+1. Transition 
+
+Makes changes happen smoothly instead of suddenly. 
+
+Example: a button slowly changes color when you hover over it. 
+       button { transition: background-color 0.5s ease; }  
+       button:hover { background-color: orange; } 
+
+ 
+
+2. Transform 
+
+Lets you move, spin, or resize things. 
+
+a. Translate → move something from one place to another. (like sliding a box to the right) 
+     div {transform: translateX(50px);} 
+
+b. Rotate → spin it around. (like turning a wheel) 
+     div { transform: rotate(45deg); 
+
+c. Scale → make it bigger or smaller. (like zooming in/out on a photo) 
+    div {transform: scale(1.5);} 
+
+
+
+3. Keyframes 
+
+A set of steps that describe how an animation should look at different times. 
+
+Example: at the start the ball is down, halfway it’s up, at the end it’s back down. 
+
+@keyframes slide { 
+  0%   { transform: translateX(0); } 
+  100% { transform: translateX(100px); } 
+} 
+
+ 
+4. Animation 
+
+Uses keyframes to make something move or change automatically. 
+
+Example: a bouncing ball that keeps moving without you touching it. 
+
+.box { 
+  animation: slide 2s infinite; 
+} 
+
+ 
+5. Attribute Selectors 
+
+Pick elements based on their extra info (attributes). 
+
+Example: input[type="text"] means “style only text boxes.” 
+input[type="text"] { 
+  border: 2px solid blue; 
+} 
+
+ 
+
+6. Pseudo-elements 
+
+Create extra parts of an element without adding HTML. 
+
+a. ::before → adds something before the content. (like putting an emoji before a word) 
+ 
+p::before { 
+  content: "👉 "; 
+} 
+
+b. ::after → adds something after the content. (like adding a checkmark at the end) 
+
+p::after { 
+  content: " ✅"; 
+} 
+
+ 
+
+7. Pseudo-classes 
+
+Style elements based on their state or position. 
+
+a. :hover → when the mouse is over it. 
+
+a:hover { 
+
+  color: red; 
+
+} 
+
+ 
+b. :focus → when it’s selected (like a text box ready to type). 
+
+input:focus { 
+  outline: 2px solid green; 
+} 
+
+ 
+c. :active → when it’s being clicked. 
+
+button:active { 
+  transform: scale(0.95); 
+} 
+
+ 
+d. :nth-child() → choose a specific item in a list. (like “color only the 2nd list item”) 
+
+li:nth-child(2) { 
+  color: purple; 
+} 
